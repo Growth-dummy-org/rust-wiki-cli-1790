@@ -1,0 +1,6 @@
+[package]
+name = "rust-wiki-cli-1790"
+version = "0.1.2"
+edition = "2021"
+
+[dependencies]
